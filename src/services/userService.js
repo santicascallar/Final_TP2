@@ -1,6 +1,6 @@
 import Factory from "../models/DAO/dao.factory.js"
 
-const userModel = await Factory("FS")
+const userModel = await Factory("MEM")
 
 const getUsuarios = async () => {
     const usuarios = await userModel.getUsuarios()

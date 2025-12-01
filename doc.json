@@ -1,1 +1,16 @@
-[{"id":1,"nombre":"marcelo","email":"marce@gmail.com","edad":23,"rango":"adulto"},{"nombre":"adasd","email":"cuscus@gmail.com","edad":90,"rango":"joven"}]
+[
+    {
+    "id": 2,
+    "nombre": "fede",
+    "email": "fede@gmail.com",
+    "edad": 50,
+    "rango": "joven"
+  },
+  {
+    "id": 2,
+    "nombre": "adasd",
+    "email": "cuscus@gmail.com",
+    "edad": 90,
+    "rango": "joven"
+  }
+]
