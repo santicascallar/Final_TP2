@@ -1,16 +1,8 @@
 [
-    {
-    "id": 2,
-    "nombre": "fede",
-    "email": "fede@gmail.com",
-    "edad": 50,
-    "rango": "joven"
+  {
+    "id": "SPY500", "latitud": -34.6037, "longitud": -58.3816
   },
   {
-    "id": 2,
-    "nombre": "adasd",
-    "email": "cuscus@gmail.com",
-    "edad": 90,
-    "rango": "joven"
+    "id": "SPY550", "latitud": -34.6037, "longitud": -58.3816
   }
 ]

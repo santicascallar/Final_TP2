@@ -1,12 +1,10 @@
 import express from "express"
-import userController from "../controller/userController.js"
+import corredorController from "../controller/corredorController.js"
+import validateMiddleware from "../middleware/validate.middleware.js"
 
 const router = express.Router()
 
-router.get("/", userController.getUsuarios)
-router.post("/", userController.postUsuarios)
-router.put("/:id", userController.putUsuarios)
-router.patch("/:id", userController.patchUsuarios)
-router.delete("/delete/:id", userController.deleteUsuarios)
+router.get("/", corredorController.getCorredores)
+router.post("/", validateMiddleware.validatePost, corredorController.postCorredores)
 
 export default router
